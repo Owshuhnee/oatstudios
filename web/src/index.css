@@ -1,0 +1,11 @@
+/* Tailwind v4: this one line pulls in all of Tailwind's utility classes. */
+@import 'tailwindcss';
+
+/* Brand colours for OAT Studios. Use them like: bg-oat-500, text-oat-900. */
+@theme {
+  --color-oat-50: #fbf8f3;
+  --color-oat-100: #f4ecdf;
+  --color-oat-500: #c8a165;
+  --color-oat-700: #8a6a3b;
+  --color-oat-900: #3d2f1c;
+}

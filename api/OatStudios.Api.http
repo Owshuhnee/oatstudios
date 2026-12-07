@@ -1,0 +1,19 @@
+# Try these in VS Code (REST Client extension) or Visual Studio / Rider.
+# Click "Send Request" above each line while the API is running.
+@api = http://localhost:5115
+
+GET {{api}}/api/products
+Accept: application/json
+
+###
+
+GET {{api}}/api/products?category=Keychains
+
+###
+
+GET {{api}}/api/products/kiwi-bird-keychain
+
+###
+
+# Should return 404 Not Found
+GET {{api}}/api/products/does-not-exist
